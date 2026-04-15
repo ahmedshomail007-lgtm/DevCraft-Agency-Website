@@ -1,0 +1,12 @@
+# robots.txt — DevCraft Agency
+# Controls how search engines crawl your site
+
+User-agent: *
+Allow: /
+
+# Block private areas if needed in future
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
